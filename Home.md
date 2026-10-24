@@ -15,6 +15,7 @@ the real C64, with the inside view a reverse engineer otherwise only gets from a
 |---|---|
 | [Architecture](Architecture) | How the chip is cut: what comes from Gideon's Ultimate, what is new, what was left out; the paths through the chip |
 | [Capabilities](Capabilities) | What the firmware does, area by area, and what it does not do |
+| [User manual](User-Manual) | Every menu, function and app, with screenshots |
 | [Resources](Resources) | Where the FPGA's LUTs, block RAM and the flash go |
 
 Installing, backup and going back: `INSTALL.md` in the repository. Origin and licence of every

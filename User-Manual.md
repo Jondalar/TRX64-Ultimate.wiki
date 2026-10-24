@@ -1,0 +1,34 @@
+# TRX64 Ultimate user manual
+
+How to use TRX64 Ultimate on the C64 Ultimate and the Ultimate 64 Elite II: every menu, every
+function and the apps. It describes release `b151154b` (app `234a0abb`). For installing and going
+back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md).
+
+| Chapter | What it covers |
+|---|---|
+| [1. Basics](Manual-1-Basics) | Opening the menu, the two looks (Commodore and Ultimate), Freeze and Overlay, keys |
+| [2. File browser](Manual-2-File-Browser) | Drives, navigation, what each file type offers |
+| [3. Action menu](Manual-3-Action-Menu) | The task menu: machine, drive, configuration, streams, developer |
+| [4. Settings](Manual-4-Settings) | Every settings page and item, with values, defaults and what they do on this bitstream |
+| [5. Cartridges](Manual-5-Cartridges) | CRT files, real cartridges in the port, saving changes, the cartridge tool `trex_crt` |
+| [6. Monitor](Manual-6-Monitor) | `trxmon`: commands, breakpoints, observers, the C64RE connection |
+| [7. Timewarp](Manual-7-Timewarp) | Rewinding the machine, the Timewarp bar |
+| [8. Apps](Manual-8-Apps) | Installing apps; `softboot` and `unzip` |
+| [9. Network](Manual-9-Network) | REST API, FTP, Telnet, streams, discovery |
+| [10. Differences](Manual-10-Differences) | What the stock firmware has and this one does not, and settings without effect |
+
+## Conventions
+
+- Key names are those printed on the C64 keyboard. **C=** is the Commodore key; C= R means hold C=
+  and press R.
+- Menu paths are written **Menu > Entry > Entry**.
+- "Our bitstream" is the TRX64 Ultimate FPGA bitstream. Where the stock bitstream behaves
+  differently it is said.
+
+## About the pictures
+
+The screenshots come from the ue2emu emulator running this release's update file with the
+capability word of our bitstream, so menus, texts and order are the firmware's own. Values that
+depend on the machine (IP and MAC addresses, the USB stick's name, the host name, dates) are the
+emulator's. Pages whose content depends on hardware the emulator does not model the same way
+(the reSID8 page, the drive menu, real cartridges) are described in tables only.
