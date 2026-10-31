@@ -79,7 +79,7 @@ A running stream is marked with an arrow in front of its name.
 | Clear Debug Log / Save Debug Log | The firmware's log (C= L shows it) |
 | Save EDID to file | The connected monitor's EDID as a `.bin` |
 | Debug Stream | No effect: our bitstream has no debug stream (the Timewarp ring and `trxmon` replace it) |
-| TRX64 Monitor | Starts `trxmon` ([6.](Manual-6-Monitor)); shown when it is installed |
+| TRX64 Monitor | Opens the monitor ([6.](Manual-6-Monitor)); part of the firmware, always there |
 
 ## Return to Main Menu
 

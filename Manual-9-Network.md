@@ -9,8 +9,8 @@ Wired Ethernet or Wi-Fi ([4. Settings](Manual-4-Settings#network)). Each service
 | FTP | 21 (passive 51000-61000) | Files on all drives |
 | Telnet | 23 | The menu in a terminal (Ultimate look) |
 | DMA service | TCP 64 | Load and run programs, keyboard, reset: the protocol of the Ultimate's tools |
-| Discovery | UDP 64 | Answers with product, versions and host name; on our bitstream also a `trx64` block (core, capabilities, board, the monitor's port while it serves) |
-| Monitor | TCP 4312 | `trxmon` for C64RE ([6.](Manual-6-Monitor)), while it runs |
+| Discovery | UDP 64 | Answers with product, versions and host name; on our bitstream also a `trx64` block (core, capabilities, board, and the monitor's RPC port) |
+| Monitor | TCP 4312 | The monitor for C64RE ([6.](Manual-6-Monitor)); served from the start, one connection at a time |
 | Streams | UDP, multicast | Video and audio of the C64 ([3.](Manual-3-Action-Menu#streams)) |
 
 ## REST API
@@ -32,7 +32,7 @@ All routes start with `/v1`. `GET /v1/help` lists them.
 | `/files/{path}:info`, `:create_d64`, `:create_d71`, `:create_d81`, `:create_dnp` | GET, PUT | Files and blank images |
 | `/streams/{video\|audio}:start`, `:stop` | PUT | Streams |
 | `/apps`, `/apps/{id}` | GET | Installed apps |
-| `/apps/{id}:run`, `/apps:run_file` | PUT | Run an app (only actions the app allows: `trxmon` `serve`, `softboot` `run`) |
+| `/apps/{id}:run`, `/apps:run_file` | PUT | Run an app (only actions its manifest allows; of the three here only `softboot` `run`) |
 | `/timewarp:status`, `:frame` | GET | Timewarp ring state |
 | `/timewarp:start`, `:stop`, `:rewind`, `:scrub`, `:scrubend` | PUT | Timewarp control |
 

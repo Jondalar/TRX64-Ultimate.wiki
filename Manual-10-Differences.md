@@ -1,6 +1,7 @@
 # 10. Differences to the stock firmware
 
 The application is Gideon Zweijtzer's Ultimate application 3.15, modified, on our own bitstream.
+It reports itself as version 0.2.0, ours and not his ([ADR-0059](https://github.com/Jondalar/TRX64-Ultimate/blob/main/docs/adr/0059-t135-installer-and-our-own-application-version.md)).
 These parts of the stock firmware are not here.
 
 ## Not available
@@ -11,7 +12,7 @@ These parts of the stock firmware are not here.
 | Tape port (Datasette, tapecart) | No tape entries; `.tap` has no menu |
 | Software IEC drive, printer emulation, UltiCopy | No such pages or entries; PRINTERS opens nothing |
 | Modem (SwiftLink/ACIA) | MODEMS opens nothing |
-| Built-in Machine Code Monitor | Replaced by `trxmon`; C= O opens `trxmon` |
+| Built-in Machine Code Monitor | Replaced by the monitor in the firmware ([6.](Manual-6-Monitor)); C= O opens it |
 | UltiSID filter tables | Replaced by the reSID8 engines and their curves |
 | Analog video out, HDMI modes other than 1080p, DVI | The output is always 1080p HDMI |
 | LED strip and keyboard light effects | The settings stay; only SHIFT LOCK lights |
@@ -30,6 +31,6 @@ Stream Debug to, Debug Stream Mode, Ulticopy Uses disk name.
 
 ## Only here
 
-The monitor `trxmon` with the C64RE connection, Timewarp, reSID8 (up to 8 SIDs), the turbo up to
+The monitor `trxmon`, part of the firmware, with the C64RE connection, Timewarp, reSID8 (up to 8 SIDs), the turbo up to
 64 MHz, writing changed cartridge images back to their files, the cartridge tool for real
 cartridges, and the Freeze menu over the still picture.

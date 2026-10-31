@@ -1,7 +1,9 @@
 # TRX64 Ultimate user manual
 
 How to use TRX64 Ultimate on the C64 Ultimate and the Ultimate 64 Elite II: every menu, every
-function and the apps. It describes release `b151154b` (app `234a0abb`). For installing and going
+function and the apps. It describes `main` after U5: host `5021852`, app `8b915e6f`, CI package
+`main-50218525`. The last published pre-release, `b151154b`, is the state before U5. For installing
+and going
 back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md).
 
 | Chapter | What it covers |
@@ -11,7 +13,7 @@ back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ul
 | [3. Action menu](Manual-3-Action-Menu) | The task menu: machine, drive, configuration, streams, developer |
 | [4. Settings](Manual-4-Settings) | Every settings page and item, with values, defaults and what they do on this bitstream |
 | [5. Cartridges](Manual-5-Cartridges) | CRT files, real cartridges in the port, saving changes, the cartridge tool `trex_crt` |
-| [6. Monitor](Manual-6-Monitor) | `trxmon`: commands, breakpoints, observers, the C64RE connection |
+| [6. Monitor](Manual-6-Monitor) | The monitor in the firmware: commands, breakpoints, observers, the C64RE connection |
 | [7. Timewarp](Manual-7-Timewarp) | Rewinding the machine, the Timewarp bar |
 | [8. Apps](Manual-8-Apps) | Installing apps; `softboot` and `unzip` |
 | [9. Network](Manual-9-Network) | REST API, FTP, Telnet, streams, discovery |
@@ -27,8 +29,9 @@ back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ul
 
 ## About the pictures
 
-The screenshots come from the ue2emu emulator running this release's update file with the
-capability word of our bitstream, so menus, texts and order are the firmware's own. Values that
+The screenshots come from the ue2emu emulator running the `b151154b` package with the
+capability word of our bitstream, so menus, texts and order are the firmware's own. The freeze
+menu (1.) was taken again on 2026-10-31, from the U5 build; the old one was cut off on the left. Values that
 depend on the machine (IP and MAC addresses, the USB stick's name, the host name, dates) are the
 emulator's. Pages whose content depends on hardware the emulator does not model the same way
 (the reSID8 page, the drive menu, real cartridges) are described in tables only.

@@ -9,11 +9,12 @@ would to the TRX64 emulator.
 
 ## Starting and leaving
 
-Install it once ([8. Apps](Manual-8-Apps)), then:
+The monitor is part of the firmware; nothing has to be installed. Its service runs from the start,
+holds the breakpoints and serves the network port whether a screen is open or not.
 
 - **C= O** in the file browser, or
 - **Developer > TRX64 Monitor** in the action menu, or
-- REST `PUT /v1/apps/trxmon:run` (no screen, only the network server).
+- **C= O** in Timewarp, which opens it on the frame the scrub bar is on ([7.](Manual-7-Timewarp)).
 
 ![trxmon after the start](img/trxmon-start.png)
 
@@ -29,8 +30,8 @@ The machine is paused at the next instruction. With the HDMI overlay the screen 
 
 | Command | Leaves how |
 |---|---|
-| `x` | Runs the machine and closes the menu. If breakpoints are set, `trxmon` keeps watching and comes back when one fires |
-| `/quit` | Ends `trxmon`; the machine stays as it is |
+| `x` | Runs the machine and closes the menu. The service keeps watching and brings the screen back when a breakpoint or an observer fires |
+| `/quit` | Drops the RPC client and closes the screen; the service and the breakpoints stay |
 
 ## Keys
 
