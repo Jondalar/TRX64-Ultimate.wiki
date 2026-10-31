@@ -1,10 +1,9 @@
 # TRX64 Ultimate user manual
 
 How to use TRX64 Ultimate on the C64 Ultimate and the Ultimate 64 Elite II: every menu, every
-function and the apps. It describes `main` after U5: host `5021852`, app `8b915e6f`, CI package
-`main-50218525`. The last published pre-release, `b151154b`, is the state before U5. For installing
-and going
-back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md).
+function and the apps. It describes release `0.2.0`, build `main-f6a4884f` (host `f6a4884`, app
+`6fe3a9f6`). The release before it, `b151154b`, is the state before the monitor moved into the
+firmware. For installing and going back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md).
 
 | Chapter | What it covers |
 |---|---|
@@ -29,9 +28,9 @@ back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ul
 
 ## About the pictures
 
-The screenshots come from the ue2emu emulator running the `b151154b` package with the
-capability word of our bitstream, so menus, texts and order are the firmware's own. The freeze
-menu (1.) was taken again on 2026-10-31, from the U5 build; the old one was cut off on the left. Values that
+The screenshots come from the ue2emu emulator with the capability word of our bitstream, so menus,
+texts and order are the firmware's own. Most of them were taken from the `b151154b` package; the
+freeze menu (1.) on 2026-10-31 from the U5 build, because the old picture was cut off on the left. Values that
 depend on the machine (IP and MAC addresses, the USB stick's name, the host name, dates) are the
 emulator's. Pages whose content depends on hardware the emulator does not model the same way
 (the reSID8 page, the drive menu, real cartridges) are described in tables only.
