@@ -1,8 +1,8 @@
 # 8. Apps
 
 Functions beyond the base firmware come as apps: `.u2a` files that the firmware loads and runs.
-Release 0.2.0 has three: `trex_crt` ([5.](Manual-5-Cartridges)), `softboot` and `unzip`; the build after
-it adds `c64re`. The monitor ([6.](Manual-6-Monitor)) was one until it became part of the firmware.
+Release 0.2.0 has four: `trex_crt` ([5.](Manual-5-Cartridges)), `c64re`, `softboot` and `unzip`. The
+monitor ([6.](Manual-6-Monitor)) was one until it became part of the firmware.
 
 ## Installing
 
@@ -25,7 +25,7 @@ this version?".
 | trex_crt | C64 Machine > Dump Cartridge, Cart Inspector, Flash Cartridge; "Write to Cartridge" on `.crt` |
 | softboot | "Run as Softboot" on `.cfw`, `.ue2`, `.u64` |
 | unzip | "Unzip to folder", "Unzip here", "Extract one file" on `.zip` |
-| c64re | C64 Machine > Save .C64RE Dump (from the build after 0.2.0) |
+| c64re | C64 Machine > Save .C64RE Dump |
 
 Apps run on the frozen machine; one at a time. Starting an app from the menu ends one that still
 runs in the background. The monitor is no longer one of them: it is in the firmware, so it keeps its

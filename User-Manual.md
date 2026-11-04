@@ -1,8 +1,8 @@
 # TRX64 Ultimate user manual
 
 How to use TRX64 Ultimate on the C64 Ultimate and the Ultimate 64 Elite II: every menu, every
-function and the apps. It describes release `0.2.0`, build `main-d71d3928` (host `d71d392`, app
-`d36dcf78`). The release before it, `b151154b`, is the state before the monitor moved into the
+function and the apps. It describes release `0.2.0`, build `main-63761352` (host `6376135`, app
+`99fccc38`). The release before it, `b151154b`, is the state before the monitor moved into the
 firmware. For installing and going back to the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md).
 
 | Chapter | What it covers |
