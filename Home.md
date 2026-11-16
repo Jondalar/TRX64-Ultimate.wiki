@@ -7,7 +7,13 @@ installs on both. Machines with the XC7A100T are not supported.
 
 It is built as a hardware runtime for [C64RE](https://github.com/Jondalar/C64ReverseEngineeringMCP):
 the real C64, with the inside view a reverse engineer otherwise only gets from an emulator
-(monitor, Timewarp, state access, an RPC interface).
+(monitor, Timewarp, state access, an RPC interface). It also brings a set of Tools which I call "Apps" (.u2a). 
+With those you can enhance the functionality of the Firmware. My examples are in the release package, it also includes
+a cartridge tool for EF, EF3, GMOD2 and PTV Megabyter. You can dump and write cartridges within 1-2 minutes with the tool.
+
+So the focus of this is absolutely *not to use it to play games*, please use the original firmwares for this. I also recommend
+you use our (upcoming) MultiCore project if you want to tinker around with the capabilities of this firmware. This way
+you will be able to easily switch between different versions. 
 
 ## Pages
 
