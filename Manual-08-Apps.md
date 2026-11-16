@@ -1,8 +1,8 @@
 # 8. Apps
 
 Functions beyond the base firmware come as apps: `.u2a` files that the firmware loads and runs.
-Release 0.3.0 has four: `trex_crt` ([5.](Manual-5-Cartridges)), `c64re`, `softboot` and `unzip`. The
-monitor ([6.](Manual-6-Monitor)) was one until it became part of the firmware.
+Release 0.3.0 has four: `trex_crt` ([5.](Manual-05-Cartridges)), `c64re`, `softboot` and `unzip`. The
+monitor ([6.](Manual-06-Monitor)) was one until it became part of the firmware.
 
 ## Installing
 
@@ -81,7 +81,7 @@ with one plugged in, and the dump can still name a cartridge image that is no lo
 machine. The browser does load a `.c64re` back (**Load State**), but a dump from this app carries no chip
 block, so it comes back coarse: its nodes are laid on the machine's own newest frame, which means
 the Timewarp ring has to be running, and the debug log lists what was not restored
-([7.](Manual-7-Timewarp)).
+([7.](Manual-07-Timewarp)).
 
 ## unzip
 

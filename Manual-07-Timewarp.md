@@ -30,9 +30,9 @@ Continuing from an older frame discards the later frames.
 
 ## From the monitor and over the network
 
-`trxmon` has `rewind`, `frame`, `goto`, `rstep` and marks ([6.](Manual-6-Monitor)). REST offers
+`trxmon` has `rewind`, `frame`, `goto`, `rstep` and marks ([6.](Manual-06-Monitor)). REST offers
 `/v1/timewarp:status`, `:frame`, `:start`, `:stop`, `:rewind`, `:scrub` and `:scrubend`
-([9.](Manual-9-Network)).
+([9.](Manual-09-Network)).
 
 ## Saving the state and loading it back
 
@@ -94,7 +94,7 @@ more: one entry writes one state.
 
 A file that carries this build's own chip block - Save State does - puts the machine back
 exactly, the CPU registers and the CIA flip-flops included, so it runs on. A file without it, a dump
-from the `c64re` app ([8.](Manual-8-Apps)) for instance, comes back coarse: its nodes are laid on the
+from the `c64re` app ([8.](Manual-08-Apps)) for instance, comes back coarse: its nodes are laid on the
 machine's own newest frame, so the ring has to be running ("No frame of this machine to build on:
 let Timewarp run first"), and the debug log says what was not restored - the VIC's raster position
 and pixel pipeline, the SID, the drive, and any keys the file had held down. A file for another

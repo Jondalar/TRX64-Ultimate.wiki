@@ -14,7 +14,7 @@ holds the breakpoints and serves the network port whether a screen is open or no
 
 - **C= O** in the file browser, or
 - **Developer > TRX64 Monitor** in the action menu, or
-- **C= O** in Timewarp, which opens it on the frame the scrub bar is on ([7.](Manual-7-Timewarp)).
+- **C= O** in Timewarp, which opens it on the frame the scrub bar is on ([7.](Manual-07-Timewarp)).
 
 ![trxmon after the start](img/trxmon-start.png)
 
@@ -119,7 +119,7 @@ While an execution breakpoint, an observer, a raster stop or a step is set, the 
 monitor stops at exact points only at normal speed. `bk clear`, `obs <name> del` and `rb -` give the turbo
 back; they stay set after `x` and `/quit`.
 
-**Rewind** (the Timewarp ring, [7.](Manual-7-Timewarp))
+**Rewind** (the Timewarp ring, [7.](Manual-07-Timewarp))
 
 | Command | Effect |
 |---|---|

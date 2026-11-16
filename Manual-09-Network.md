@@ -1,6 +1,6 @@
 # 9. Network
 
-Wired Ethernet or Wi-Fi ([4. Settings](Manual-4-Settings#network)). Each service can be switched off in
+Wired Ethernet or Wi-Fi ([4. Settings](Manual-04-Settings#network)). Each service can be switched off in
 **Network Settings**; **Network Password** protects them.
 
 | Service | Port | Use |
@@ -10,8 +10,8 @@ Wired Ethernet or Wi-Fi ([4. Settings](Manual-4-Settings#network)). Each service
 | Telnet | 23 | The menu in a terminal (Ultimate look) |
 | DMA service | TCP 64 | Load and run programs, keyboard, reset: the protocol of the Ultimate's tools |
 | Discovery | UDP 64 | Answers with product, versions and host name; on our bitstream also a `trx64` block (core, capabilities, board, and the monitor's RPC port) |
-| Monitor | TCP 4312 | The monitor for C64RE ([6.](Manual-6-Monitor)); served from the start, one connection at a time |
-| Streams | UDP, multicast | Video and audio of the C64 ([3.](Manual-3-Action-Menu#streams)) |
+| Monitor | TCP 4312 | The monitor for C64RE ([6.](Manual-06-Monitor)); served from the start, one connection at a time |
+| Streams | UDP, multicast | Video and audio of the C64 ([3.](Manual-03-Action-Menu#streams)) |
 
 ## REST API
 

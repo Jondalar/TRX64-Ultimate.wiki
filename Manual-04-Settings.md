@@ -84,7 +84,7 @@ tape -36 dB (drive and tape: **no effect**).
 |---|---|---|---|
 | Kernal ROM, BASIC ROM, Character ROM | a file from the ROM folder | kernal.bin, basic.bin, chars.bin | The C64's ROMs |
 | Cartridge | a `.crt`, empty = none | empty | Cartridge image loaded at start and reset |
-| Save Changed Cartridge | Off, Ask, Auto | Ask | Writes flash and EEPROM changes of a cartridge image back to its file ([5.](Manual-5-Cartridges)) |
+| Save Changed Cartridge | Off, Ask, Auto | Ask | Writes flash and EEPROM changes of a cartridge image back to its file ([5.](Manual-05-Cartridges)) |
 | RAM Expansion Unit | Disabled, Enabled, GeoRAM Mode | Disabled | The REU. **While the REU is on, the Timewarp ring is off** |
 | Size | 128 KB ... 16 MB | 2 MB | REU size |
 | Command Interface | Disabled, Enabled | Disabled | The Ultimate Command Interface at $DF1C |
@@ -106,7 +106,7 @@ The same items as above plus:
 | DMA Load Mimics ID: | 8 ... 31 | 8 | The device number a DMA load reports |
 
 The cartridge tool needs Cartridge Preference **Auto** or **External** and the cartridge plugged in
-before the C64 was last reset ([5.](Manual-5-Cartridges)).
+before the C64 was last reset ([5.](Manual-05-Cartridges)).
 
 ### Turbo Settings (TURBO BOOST)
 
@@ -141,7 +141,7 @@ Both live in the machine's control module, not in the settings flash.
 
 | Item | Values | Default | Effect |
 |---|---|---|---|
-| Interface Type | Freeze, Overlay on HDMI | Overlay on HDMI | Where the menu appears ([1.](Manual-1-Basics#freeze-and-overlay)) |
+| Interface Type | Freeze, Overlay on HDMI | Overlay on HDMI | Where the menu appears ([1.](Manual-01-Basics#freeze-and-overlay)) |
 | Overlay Transparency | 0%, 25%, 50%, 75% | 25% | How much of the frozen picture shows behind the Freeze menu |
 | User Interface | Automatic, Ultimate, Commodore | Automatic | The look |
 | Navigation Style | Quick Search, WASD Cursors | WASD Cursors on a C64 Ultimate | Typing jumps to names, or W/A/S/D move |
@@ -242,7 +242,7 @@ the list). Each item exists for engine 1 and engine 2.
 | Host Name | text | from the machine | Name on the network |
 | Unique ID | Default, or entered | Default | ID in the discovery answer |
 | Network Password | text | none | Protects REST, FTP, Telnet |
-| Ultimate Ident Service, Ultimate DMA Service, Telnet Remote Menu Service, FTP File Service, Web Remote Control Service | Disabled, Enabled | Enabled | The services of [9.](Manual-9-Network) |
+| Ultimate Ident Service, Ultimate DMA Service, Telnet Remote Menu Service, FTP File Service, Web Remote Control Service | Disabled, Enabled | Enabled | The services of [9.](Manual-09-Network) |
 | Log to Syslog Server | address | empty | Sends the log to a syslog server |
 | SNTP Enable, TimeZone, Time Server 1-3 | | Enabled, Western Europe, ... | Clock from the network. There is no battery clock: the time is set from the network at start |
 

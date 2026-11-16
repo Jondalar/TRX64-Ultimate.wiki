@@ -12,7 +12,7 @@ These parts of the stock firmware are not here.
 | Tape port (Datasette, tapecart) | No tape entries; `.tap` has no menu |
 | Software IEC drive, printer emulation, UltiCopy | No such pages or entries; PRINTERS opens nothing |
 | Modem (SwiftLink/ACIA) | MODEMS opens nothing |
-| Built-in Machine Code Monitor | Replaced by the monitor in the firmware ([6.](Manual-6-Monitor)); C= O opens it |
+| Built-in Machine Code Monitor | Replaced by the monitor in the firmware ([6.](Manual-06-Monitor)); C= O opens it |
 | UltiSID filter tables | Replaced by the reSID8 engines and their curves |
 | Analog video out, DVI, PC 1024 x 768 and 1280 x 1024 | No analog output; HDMI only; the two PC modes give 800 x 600 (576p at 50 Hz) |
 | LED strip and keyboard light effects | The settings stay; only SHIFT LOCK lights |

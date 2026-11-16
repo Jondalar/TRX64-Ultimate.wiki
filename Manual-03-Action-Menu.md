@@ -25,8 +25,8 @@ Shown when the current folder is writable.
 
 | Entry | When | Effect |
 |---|---|---|
-| Timewarp | Freeze menu, our bitstream | The Timewarp bar ([7.](Manual-7-Timewarp)) |
-| Save State | the ring holds a frame | The machine and its medium as one `.c64re`, beside the image that is running ([7.](Manual-7-Timewarp)) |
+| Timewarp | Freeze menu, our bitstream | The Timewarp bar ([7.](Manual-07-Timewarp)) |
+| Save State | the ring holds a frame | The machine and its medium as one `.c64re`, beside the image that is running ([7.](Manual-07-Timewarp)) |
 | Reset C64 | | Reset; the menu closes |
 | Reboot C64 | | Cold start of cartridge and KERNAL |
 | Reboot (Clr Mem) | | Clears the RAM, then reboots |
@@ -36,7 +36,7 @@ Shown when the current folder is writable.
 | Save REU Memory | writable folder | The REU as a `.reu` file |
 | Save Cartridge | a cartridge image is loaded | Writes the cartridge with its flash and EEPROM changes to a `.crt` and makes that file its source |
 | Save MP3 Drv A..D | that RAM drive is set up | Saves it as a disk image |
-| Dump Cartridge, Cart Inspector, Flash Cartridge | `trex_crt` installed | The cartridge tool ([5.](Manual-5-Cartridges)) |
+| Dump Cartridge, Cart Inspector, Flash Cartridge | `trex_crt` installed | The cartridge tool ([5.](Manual-05-Cartridges)) |
 
 ## Built-in Drive A
 
@@ -80,7 +80,7 @@ A running stream is marked with an arrow in front of its name.
 | Clear Debug Log / Save Debug Log | The firmware's log (C= L shows it) |
 | Save EDID to file | The connected monitor's EDID as a `.bin` |
 | Debug Stream | No effect: our bitstream has no debug stream (the Timewarp ring and `trxmon` replace it) |
-| TRX64 Monitor | Opens the monitor ([6.](Manual-6-Monitor)); part of the firmware, always there |
+| TRX64 Monitor | Opens the monitor ([6.](Manual-06-Monitor)); part of the firmware, always there |
 
 ## Return to Main Menu
 

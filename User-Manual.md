@@ -7,15 +7,15 @@ the stock firmware see [INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/b
 
 | Chapter | What it covers |
 |---|---|
-| [1. Basics](Manual-1-Basics) | Opening the menu, the two looks (Commodore and Ultimate), Freeze and Overlay, keys |
-| [2. File browser](Manual-2-File-Browser) | Drives, navigation, what each file type offers |
-| [3. Action menu](Manual-3-Action-Menu) | The task menu: machine, drive, configuration, streams, developer |
-| [4. Settings](Manual-4-Settings) | Every settings page and item, with values, defaults and what they do on this bitstream |
-| [5. Cartridges](Manual-5-Cartridges) | CRT files, real cartridges in the port, saving changes, the cartridge tool `trex_crt` |
-| [6. Monitor](Manual-6-Monitor) | The monitor in the firmware: commands, breakpoints, observers, the C64RE connection |
-| [7. Timewarp](Manual-7-Timewarp) | Rewinding the machine, the Timewarp bar, saving the state with its medium and loading it back |
-| [8. Apps](Manual-8-Apps) | Installing apps; `softboot` and `unzip` |
-| [9. Network](Manual-9-Network) | REST API, FTP, Telnet, streams, discovery |
+| [1. Basics](Manual-01-Basics) | Opening the menu, the two looks (Commodore and Ultimate), Freeze and Overlay, keys |
+| [2. File browser](Manual-02-File-Browser) | Drives, navigation, what each file type offers |
+| [3. Action menu](Manual-03-Action-Menu) | The task menu: machine, drive, configuration, streams, developer |
+| [4. Settings](Manual-04-Settings) | Every settings page and item, with values, defaults and what they do on this bitstream |
+| [5. Cartridges](Manual-05-Cartridges) | CRT files, real cartridges in the port, saving changes, the cartridge tool `trex_crt` |
+| [6. Monitor](Manual-06-Monitor) | The monitor in the firmware: commands, breakpoints, observers, the C64RE connection |
+| [7. Timewarp](Manual-07-Timewarp) | Rewinding the machine, the Timewarp bar, saving the state with its medium and loading it back |
+| [8. Apps](Manual-08-Apps) | Installing apps; `softboot` and `unzip` |
+| [9. Network](Manual-09-Network) | REST API, FTP, Telnet, streams, discovery |
 | [10. Differences](Manual-10-Differences) | What the stock firmware has and this one does not, and settings without effect |
 
 ## Conventions

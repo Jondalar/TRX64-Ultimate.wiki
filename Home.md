@@ -23,9 +23,9 @@ gateware block: `PROVENANCE.md`. Building: `BUILD.md`.
 
 ## Status
 
-Pre-release, for internal testers. Milestone M1 (drop-in replacement for Gideon's core plus
-the TRX64 functions, booting from flash without JTAG) is reached; M2 (parity gaps, Timewarp and
-monitor extras, SID sockets, tests) is in progress.
+Release 0.3.0 (build `main-31e69921`, 2026-11-16); the files are on the releases page, the way to
+install them in `INSTALL.md`. The milestones of the beginning ended when the platform work moved into
+its own project, TRX64U-MultiCore (ADR-0066 in the repository); what is open is in `TODO.md`.
 
 ## Thanks
 

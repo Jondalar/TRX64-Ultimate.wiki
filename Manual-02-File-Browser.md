@@ -29,7 +29,7 @@ RETURN opens the context menu. Every entry has, after its type's own entries:
 | Delete | writable drive | Asks, then deletes (folders with their content) |
 | Run with App | a program `/Flash/apps/<EXT>.prg` exists for the extension | Loads the file into REU memory and starts that program |
 
-Entries added by installed apps follow at the end ([8. Apps](Manual-8-Apps)).
+Entries added by installed apps follow at the end ([8. Apps](Manual-08-Apps)).
 
 ## Per file type
 
@@ -71,7 +71,7 @@ program can bring its own settings.
 
 | Entry | Effect |
 |---|---|
-| Run Cart | Loads the image and starts it (a changed previous cartridge is saved first if set so, [5.](Manual-5-Cartridges)) |
+| Run Cart | Loads the image and starts it (a changed previous cartridge is saved first if set so, [5.](Manual-05-Cartridges)) |
 | Copy to Flash | Copies the file to the flash disk and makes it the startup cartridge |
 | Write to Cartridge | (`trex_crt` app) writes the image to a real flash cartridge in the port |
 
@@ -86,9 +86,9 @@ program can bring its own settings.
 | .bin, .rom, .64c | Set as Char ROM (4 KB); Set as Kernal ROM, Set as Basic ROM, Load Kernal (8 KB); Load Drive ROM, Set as 1541 ROM (16/32 KB) |
 | .cfg | Load Settings |
 | .vpl | Apply Palette, Set as Default |
-| .c64re, .c64rering | Load State: puts the machine back at that moment, with its medium ([7.](Manual-7-Timewarp)) |
-| .trxring | Load Ring: the whole timeline back, so it can be rewound again ([7.](Manual-7-Timewarp)) |
-| .u2a | Run App ([8.](Manual-8-Apps)) |
+| .c64re, .c64rering | Load State: puts the machine back at that moment, with its medium ([7.](Manual-07-Timewarp)) |
+| .trxring | Load Ring: the whole timeline back, so it can be rewound again ([7.](Manual-07-Timewarp)) |
+| .u2a | Run App ([8.](Manual-08-Apps)) |
 | .cfw, .ue2 | Run Update ([INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md)); Run as Softboot (`softboot` app) |
 | .zip | Unzip to folder, Unzip here, Extract one file (`unzip` app) |
 | .tap | Nothing: there is no tape port on this bitstream |

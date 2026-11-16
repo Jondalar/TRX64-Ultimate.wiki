@@ -19,7 +19,7 @@ flash disk is not mounted.
 ## The two looks
 
 The menu has two looks, chosen with **User Interface** in the user interface settings
-([4. Settings](Manual-4-Settings#user-interface-settings)). **Automatic** (the default) picks the
+([4. Settings](Manual-04-Settings#user-interface-settings)). **Automatic** (the default) picks the
 Commodore look on a C64 Ultimate and the Ultimate look on an Ultimate 64 Elite II.
 
 **Commodore look.** The menu opens on a main menu of large entries:
@@ -28,7 +28,7 @@ Commodore look on a C64 Ultimate and the Ultimate look on an Ultimate 64 Elite I
 
 | Entry | Opens |
 |---|---|
-| DISK FILE BROWSER | The file browser ([2.](Manual-2-File-Browser)) |
+| DISK FILE BROWSER | The file browser ([2.](Manual-02-File-Browser)) |
 | COMMOSERVE FILE SEARCH | The Assembly64/CommoServe search form (needs a network link) |
 | MEMORY & ROMS | Memory Configuration |
 | TURBO BOOST | Turbo Settings |
@@ -67,7 +67,7 @@ Both looks lead to the same settings pages and actions.
 ![Menu in Freeze mode](img/main-menu-freeze.png)
 
 The machine is stopped without any bus cycle: nothing is written into C64 memory to show the menu.
-Timewarp ([7.](Manual-7-Timewarp)) works only from the Freeze menu.
+Timewarp ([7.](Manual-07-Timewarp)) works only from the Freeze menu.
 
 Telnet (port 23) shows the same menus in a terminal, always in the Ultimate look.
 
@@ -104,7 +104,7 @@ Keys that work in the file browser and in every list:
 | C= L | Show the debug log |
 | C= J | Swap the joystick ports |
 | C= I | Swap Freeze and Overlay (Ultimate look) |
-| C= O | Open the monitor `trxmon` ([6.](Manual-6-Monitor)) |
+| C= O | Open the monitor `trxmon` ([6.](Manual-06-Monitor)) |
 
 These work in every menu:
 

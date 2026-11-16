@@ -37,7 +37,7 @@ External the cartridge starts as on a C64. Tested: EasyFlash 1, EasyFlash 3, Meg
 ## The cartridge tool `trex_crt`
 
 Dumps a real cartridge to a `.crt`, writes a `.crt` to a real flash cartridge, and shows a
-cartridge's memory. It is an app ([8.](Manual-8-Apps)): once installed it adds **C64 Machine > Dump
+cartridge's memory. It is an app ([8.](Manual-08-Apps)): once installed it adds **C64 Machine > Dump
 Cartridge / Cart Inspector / Flash Cartridge** and **Write to Cartridge** on `.crt` files. Started
 with Run App it shows a chooser:
 
