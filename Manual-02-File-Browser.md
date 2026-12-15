@@ -1,5 +1,11 @@
 # 2. File browser
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 ![File browser, Commodore look](img/file-browser-commodore.png)
 
 ## Drives
@@ -89,7 +95,7 @@ program can bring its own settings.
 | .c64re, .c64rering | Load State: puts the machine back at that moment, with its medium ([7.](Manual-07-Timewarp)) |
 | .trxring | Load Ring: the whole timeline back, so it can be rewound again ([7.](Manual-07-Timewarp)) |
 | .u2a | Run App ([8.](Manual-08-Apps)) |
-| .cfw, .ue2 | Run Update ([INSTALL.md](https://github.com/Jondalar/TRX64-Ultimate/blob/main/INSTALL.md)); Run as Softboot (`softboot` app) |
+| .cfw, .ue2 | Run as Softboot (`softboot` app) |
 | .zip | Unzip to folder, Unzip here, Extract one file (`unzip` app) |
 | .tap | Nothing: there is no tape port on this bitstream |
 

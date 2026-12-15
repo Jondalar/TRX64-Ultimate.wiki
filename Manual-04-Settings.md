@@ -1,5 +1,11 @@
 # 4. Settings
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 F2 opens the complete settings tree; in the Commodore look the main menu opens single pages and
 **ADVANCED SETTINGS** opens the tree.
 

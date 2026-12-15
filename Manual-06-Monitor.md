@@ -1,5 +1,11 @@
 # 6. Monitor (`trxmon`)
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 `trxmon` is a machine-code monitor for the running C64. It stops the machine in the hardware, so it
 never writes into C64 memory to do so: no BRK, no changed vectors. Its commands and output follow
 the TRX64 emulator's monitor (VICE style). It needs our bitstream.

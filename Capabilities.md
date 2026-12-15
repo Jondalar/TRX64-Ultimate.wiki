@@ -1,5 +1,11 @@
 # Capabilities
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 State of `main`. "Untested" means built, but not yet confirmed on the board.
 
 ## C64 machine
@@ -42,7 +48,6 @@ State of `main`. "Untested" means built, but not yet confirmed on the board.
 | Input | C64U keyboard and P7 keyboard, joysticks, keyboard and joystick injection from the app |
 | LEDs | Case LEDs, keyboard LEDs, SHIFT LOCK |
 | Apps | `.u2a` apps from the file browser; installed apps add entries to the F5 task menu and the file context menus |
-| Update | Updater for bitstream and application with a restore bundle and a raw flash backup; boots from flash without JTAG |
 
 ## Not supported
 

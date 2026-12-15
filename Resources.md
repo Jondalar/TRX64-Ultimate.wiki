@@ -1,5 +1,11 @@
 # Resources
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 Post-route numbers of the current `main` gateware (CI build of 2026-10-22, Vivado 2024.1,
 `c64_basic.utilization.rpt` and `c64_basic.utilization_hier.rpt` of the package).
 
@@ -40,5 +46,4 @@ Sums of the hierarchy report; the area sums overlap by less than 0.5 %.
 | 0xFE8000-0xFFFFFF | Settings |
 
 The boot ROM in the bitstream loads the application from 0x220000 only when the bitstream at
-0x000000 carries the running bitstream's build stamp. The updater writes both ranges and keeps
-the flash drive and the settings.
+0x000000 carries the running bitstream's build stamp.

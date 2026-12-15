@@ -1,20 +1,25 @@
 # TRX64 Ultimate
 
-TRX64 Ultimate is an alternative firmware for the **Commodore 64 Ultimate** and the
-**Ultimate 64 Elite II**: its own FPGA bitstream for the Artix-7 XC7A50T plus a modified
-Ultimate application (3.15) on top of it. Both machines use the same mainboard; one build
-installs on both. The new C64C Ultimate and the C77, with the XC7A100T, are not supported for
-now; we are working on it.
+TRX64 Ultimate is a C64 core for the **Commodore 64 Ultimate** and the **Ultimate 64 Elite II**: its own FPGA
+bitstream for the Artix-7 XC7A50T plus its application, in one file, `trx64u.cor`. It runs only as a core of
+[TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore), never on its own: MultiCore's host installs,
+starts and updates it, and MultiCore's releases carry it. The new C64C Ultimate and the C77, with the XC7A100T, are not
+supported for now.
 
 It is built as a hardware runtime for [C64RE](https://github.com/Jondalar/C64ReverseEngineeringMCP):
 the real C64, with the inside view a reverse engineer otherwise only gets from an emulator
-(monitor, Timewarp, state access, an RPC interface). It also brings a set of Tools which I call "Apps" (.u2a). 
-With those you can enhance the functionality of the Firmware. My examples are in the release package, it also includes
-a cartridge tool for EF, EF3, GMOD2 and PTV Megabyter. You can dump and write cartridges within 1-2 minutes with the tool.
+(monitor, Timewarp, state access, an RPC interface). It also carries a cartridge tool for EF, EF3, GMOD2 and PTV
+Megabyter: you can dump and write cartridges within 1-2 minutes.
 
-So the focus of this is absolutely *not to use it to play games*, please use the original firmwares for this. I also recommend
-you use our [MultiCore project](https://github.com/Jondalar/TRX64U-MultiCore) if you want to tinker around with the capabilities of this firmware. This way
-you will be able to easily switch between different versions. 
+So the focus of this is absolutely *not to use it to play games*, please use the original firmwares for this.
+
+- Installing MultiCore (from the original firmware, with MultiCore's `.ue2`/`.cfw` installer): [chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)
+- Updating (the `.txu`, F3 → **U**): [9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)
+- The core's menu: [11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)
+- Going back to the original firmware: [chapter 14](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/14-recovery-and-way-back.md)
+
+There is no stand-alone TRX64 Ultimate firmware any more: no `.cfw` and no `.ue2` of this project, no **Run Update**.
+The pages below describe that old firmware (up to release 0.3.1) and say so at their top.
 
 ## Pages
 
@@ -25,13 +30,14 @@ you will be able to easily switch between different versions.
 | [User manual](User-Manual) | Every menu, function and app, with screenshots |
 | [Resources](Resources) | Where the FPGA's LUTs, block RAM and the flash go |
 
-Installing, backup and going back: `INSTALL.md` in the repository. Origin and licence of every
+Installing: `INSTALL.md` in the repository (it points to MultiCore). Origin and licence of every
 gateware block: `PROVENANCE.md`. Building: `BUILD.md`.
 
 ## Status
 
-Release 0.3.1 (build `main-d94aa68e`, 2026-11-22); the files are on the releases page, the way to
-install them in `INSTALL.md`. The milestones of the beginning ended when the platform work moved into
+Release 0.4.2 (2026-12-15): `trx64u.cor` on the releases page; a MultiCore release brings it to the board once it pins
+it (MultiCore 0.3.3 carries 0.4.1). The last
+stand-alone firmware was 0.3.1 (build `main-d94aa68e`, 2026-11-22). The milestones of the beginning ended when the platform work moved into
 its own project, TRX64U-MultiCore (ADR-0066 in the repository); what is open is in `TODO.md`.
 
 ## Thanks

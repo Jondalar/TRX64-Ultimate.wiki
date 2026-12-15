@@ -1,5 +1,11 @@
 # Architecture
 
+> **Old state, no longer built.** This page describes the stand-alone firmware up to release 0.3.1 (Gideon's
+> application, installed with its own updater). TRX64 Ultimate now runs only as the core `trx64u` of
+> [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore): its menu is MultiCore's
+> ([manual, 11.2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/11-cores.md#112-trx64-c64)); installing ([chapter 2](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/02-installation.md)) and
+> updating ([9.3](https://github.com/Jondalar/TRX64U-MultiCore/blob/main/docs/manual/09-update-restore-package.md#93-update-u)) are MultiCore's.
+
 One bitstream for the XC7A50T. It has two halves that share the DDR2 memory: the **C64 half**
 (the machine itself plus the TRX64 functions) and the **Ultimate half** (Gideon's system around
 the RISC-V CPU that runs the Ultimate application). The application talks to the C64 half
@@ -75,5 +81,3 @@ at once) and the Timewarp ring.
 The Ultimate application runs on the RISC-V. Functions beyond Gideon's come as loadable apps
 (`.u2a`) where possible: `trex_crt` (cartridge tool), `c64re` (the machine as a `.c64re` snapshot for C64RE),
 `softboot`, `unzip`.
-The application's updater installs bitstream and application together and
-writes a restore bundle first.
